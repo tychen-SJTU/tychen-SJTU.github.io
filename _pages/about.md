@@ -88,7 +88,7 @@ My research focuses on:
         <span style="font-weight:bold; font-size:1.1em;">Loop-Distill: Refining Information Flow in Diffusion Large Language Models</span>
       </a>
       <br>
-      <strong>Tieyuan Chen</strong>, Huabin Liu, Ruiqi Liang, Shijie Li, Xuyang Zhang, Weiyao Lin, Jianguo Li
+      <strong>Tieyuan Chen</strong>, Huabin Liu, Ruiqi Liang, Shijie Li, Xuyang Zhang, Yang Hu, Weiyao Lin, Jianguo Li
       <br>
       <em>International Conference on Learning Representations (ICLR), 2027</em>
       <br>
