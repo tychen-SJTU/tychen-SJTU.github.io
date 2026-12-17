@@ -80,7 +80,23 @@ My research focuses on:
     </td>
   </tr>
 
-  <!-- Paper 3: TPAMI -->
+  <!-- Paper 3: ICLR 2027 -->
+  <tr>
+    <td style="padding:20px;width:30%;vertical-align:middle"></td>
+    <td style="padding:20px;width:70%;vertical-align:middle">
+      <a href="https://openreview.net/forum?id=w9AtxUbfFB">
+        <span style="font-weight:bold; font-size:1.1em;">Loop-Distill: Refining Information Flow in Diffusion Large Language Models</span>
+      </a>
+      <br>
+      <strong>Tieyuan Chen</strong>, Huabin Liu, Ruiqi Liang, Shijie Li, Xuyang Zhang, Weiyao Lin, Jianguo Li
+      <br>
+      <em>International Conference on Learning Representations (ICLR), 2027</em>
+      <br>
+      <a href="https://openreview.net/forum?id=w9AtxUbfFB"><img src="https://img.shields.io/badge/OpenReview-Paper-8C1B13" alt="OpenReview"></a>
+    </td>
+  </tr>
+
+  <!-- Paper 4: TPAMI -->
   <tr>
     <td style="padding:20px;width:30%;vertical-align:middle">
       <img src="../main_mecd2.png" alt="MECD+" style="width:100%; max-width:250px; border-radius:5px; box-shadow:0 2px 5px rgba(0,0,0,0.1)">
@@ -99,7 +115,7 @@ My research focuses on:
     </td>
   </tr>
 
-  <!-- Paper 4: IJCV 2026 -->
+  <!-- Paper 5: IJCV 2026 -->
   <tr>
     <td style="padding:20px;width:30%;vertical-align:middle">
       <img src="../main_ivqa.png" alt="Implicit VideoQA" style="width:100%; max-width:250px; border-radius:5px; box-shadow:0 2px 5px rgba(0,0,0,0.1)">
@@ -118,7 +134,7 @@ My research focuses on:
     </td>
   </tr>
 
-  <!-- Paper 5: TCSVT -->
+  <!-- Paper 6: TCSVT -->
   <tr>
     <td style="padding:20px;width:30%;vertical-align:middle">
       <img src="../main_csta.png" alt="CSTA" style="width:100%; max-width:250px; border-radius:5px; box-shadow:0 2px 5px rgba(0,0,0,0.1)">
@@ -170,3 +186,4 @@ My research focuses on:
 **Reviewer for Top Conferences**
 * 2025: NeurIPS, ICLR, ICML, CVPR, AAAI, ICCV
 * 2026: NeurIPS, ICLR, ICML, CVPR, AAAI, ECCV
+* 2027: ICLR, ICML, CVPR, AAAI
