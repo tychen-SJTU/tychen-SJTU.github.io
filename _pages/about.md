@@ -82,7 +82,9 @@ My research focuses on:
 
   <!-- Paper 3: ICLR 2027 -->
   <tr>
-    <td style="padding:20px;width:30%;vertical-align:middle"></td>
+    <td style="padding:20px;width:30%;vertical-align:middle">
+      <img src="../distill.png" alt="Loop-Distill" style="width:100%; max-width:250px; border-radius:5px; box-shadow:0 2px 5px rgba(0,0,0,0.1)">
+    </td>
     <td style="padding:20px;width:70%;vertical-align:middle">
       <a href="https://openreview.net/forum?id=w9AtxUbfFB">
         <span style="font-weight:bold; font-size:1.1em;">Loop-Distill: Refining Information Flow in Diffusion Large Language Models</span>
@@ -95,6 +97,7 @@ My research focuses on:
       <a href="https://openreview.net/forum?id=w9AtxUbfFB"><img src="https://img.shields.io/badge/OpenReview-Paper-8C1B13" alt="OpenReview"></a>
     </td>
   </tr>
+
 
   <!-- Paper 4: TPAMI -->
   <tr>
