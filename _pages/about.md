@@ -95,9 +95,9 @@ My research focuses on:
       <em>International Conference on Learning Representations (ICLR), 2027</em>
       <br>
       <a href="https://openreview.net/forum?id=w9AtxUbfFB"><img src="https://img.shields.io/badge/OpenReview-Paper-8C1B13" alt="OpenReview"></a>
+      <a href="https://www.alphaxiv.org/pdf/2612.loop-distill"><img src="https://img.shields.io/badge/alphaXiv-PDF-2563EB" alt="alphaXiv PDF"></a>
     </td>
   </tr>
-
 
   <!-- Paper 4: TPAMI -->
   <tr>
@@ -173,8 +173,13 @@ My research focuses on:
   <br> **Role:** Contributor (*Megatron AI Infra Support*) | *Oct. 2025*
   <br> <a href="https://arxiv.org/pdf/2509.24389"><img src="https://img.shields.io/badge/arXiv-2509.24389-b31b1b.svg?logo=arXiv" alt="arXiv"></a> <a href="https://huggingface.co/inclusionAI/LLaDA-MoE-7B-A1B-Instruct"><img src="https://img.shields.io/badge/Model-HuggingFace-FFD21E?logo=huggingface&logoColor=black" alt="HuggingFace"></a>
 
+- **[UpLoop: Upcycling Large Language Models with Gated Loop](https://arxiv.org/pdf/2610.25004)**
+  <br> *The first post-training method that uses a leanable gated layer-wise loop to improve pretrained LLMs beyond the two-loop performance plateau, with over 2× inference speedup from self-speculative decoding and cross-loop sharing.*
+  <br> **Role:** First Author | *Oct. 2026*
+  <br> <a href="https://arxiv.org/pdf/2610.25004"><img src="https://img.shields.io/badge/arXiv-2610.25004-b31b1b.svg?logo=arXiv" alt="arXiv"></a>
+
 - **[DND: Boosting Large Language Models with Dynamic Nested Depth](https://arxiv.org/pdf/2510.11001)**
-  <br> *The first scaled method which Improves LLM reasoning capabilities by dynamically adjusting compute depth via a novel nested architecture (MoE 30B-A3B).*
+  <br> *The first scaled method that improves LLM reasoning capabilities by dynamically adjusting compute depth via a novel nested architecture (MoE 30B-A3B).*
   <br> **Role:** Independent First Author | *Sep. 2025*
   <br> <a href="https://arxiv.org/pdf/2510.11001"><img src="https://img.shields.io/badge/arXiv-2510.11001-b31b1b.svg?logo=arXiv" alt="arXiv"></a>
 
